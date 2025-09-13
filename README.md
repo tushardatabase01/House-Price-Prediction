@@ -8,7 +8,7 @@ This project focuses on predicting house sale prices using the Ames Housing Data
 It applies data preprocessing, exploratory data analysis (EDA), feature engineering, and machine learning models to build a robust price prediction system.
 
  
- #Objectives
+ ## Objectives
 
 Perform data cleaning and preprocessing (handling missing values, encoding categorical features).
 
@@ -32,7 +32,7 @@ Numerical: LotArea, OverallQual, YearBuilt, GrLivArea, GarageCars, etc.
 
 Categorical: Neighborhood, HouseStyle, RoofStyle, Exterior, etc.
 
- #Tech Stack
+ ## Tech Stack
 
 Programming: Python (Jupyter Notebook)
 
@@ -44,7 +44,7 @@ Matplotlib, Seaborn – Visualization
 
 Scikit-learn – ML models & evaluation
 
- #Workflow
+ ## Workflow
 
 Data Preprocessing
 
@@ -70,7 +70,7 @@ Identified top predictors like OverallQual, GrLivArea, GarageCars, YearBuilt.
 
 Modeling
 
-#Applied regression models:
+## Applied regression models:
 
 Linear Regression
 
@@ -86,7 +86,7 @@ Evaluation
 
 Random Forest and Gradient Boosting performed best with higher R² and lower RMSE.
 
- #Key Insights
+ ## Key Insights
 
 Overall Quality (OverallQual) and Living Area (GrLivArea) were the strongest predictors of price.
 
